@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Salvaje Oeste — La América Antigua</title>
+  <meta name="description" content="Viaja al corazón del Salvaje Oeste. Forajidos, indios, caballos salvajes, ferrocarril y paisajes épicos de la América Antigua.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Special+Elite&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════
+     LOADER
+════════════════════════════════════════════ -->
+<div id="loader">
+  <p class="loader-title">EL SALVAJE OESTE</p>
+  <p class="loader-sub">LA AMÉRICA ANTIGUA · 1865 – 1895</p>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     NAV
+════════════════════════════════════════════ -->
+<nav>
+  <div class="nav-logo">☆ EL OESTE ☆</div>
+  <ul class="nav-links">
+    <li><a href="#historia">Historia</a></li>
+    <li><a href="#forajidos">Forajidos</a></li>
+    <li><a href="#indios">Pueblos</a></li>
+    <li><a href="#caballos">Caballos</a></li>
+    <li><a href="#ferrocarril">Ferrocarril</a></li>
+    <li><a href="#fauna">Fauna</a></li>
+    <li><a href="#mapa">Mapa</a></li>
+  </ul>
+</nav>
+
+<!-- ═══════════════════════════════════════════
+     HERO
+════════════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <canvas id="particles"></canvas>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">América · 1865 – 1895</p>
+    <h1 class="hero-title">EL SALVAJE<br>OESTE</h1>
+    <p class="hero-subtitle">Una tierra de honor, pólvora y horizontes infinitos</p>
+  </div>
+  <div class="hero-scroll">DESCUBRE<br></div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     HISTORIA
+════════════════════════════════════════════ -->
+<section id="historia">
+  <h2 class="section-title reveal">La Era Dorada del Oeste</h2>
+  <div class="section-divider reveal"><span>✦</span></div>
+  <div class="historia-grid">
+    <div class="historia-text reveal-left">
+      <p>Tras la Guerra Civil, millones de americanos miraron hacia el horizonte en busca de una segunda oportunidad. El oeste prometía tierras vírgenes, riqueza oculta bajo la tierra y una libertad que ninguna ciudad podía ofrecer.</p>
+      <p>Entre 1865 y 1895, la frontera americana se convirtió en escenario de los dramas más épicos de la historia: batallas entre civilizaciones, la fiebre del oro, el rugido de las locomotoras y el galope de caballos salvajes bajo cielos de fuego.</p>
+      <div class="stat-cards">
+        <div class="stat-card reveal">
+          <div class="stat-num" data-target="4000000" data-suffix="">4M</div>
+          <div class="stat-label">Colonos hacia el Oeste</div>
+        </div>
+        <div class="stat-card reveal">
+          <div class="stat-num" data-target="30" data-suffix="M">30M</div>
+          <div class="stat-label">Bisontes en 1800</div>
+        </div>
+        <div class="stat-card reveal">
+          <div class="stat-num" data-target="1869" data-suffix="">1869</div>
+          <div class="stat-label">1er Ferrocarril Transcontinental</div>
+        </div>
+      </div>
+    </div>
+    <div class="historia-img reveal-right">
+      <img src="atardecer salvaje.png" alt="Atardecer en el Salvaje Oeste">
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FORAJIDOS — WANTED
+════════════════════════════════════════════ -->
+<section id="forajidos">
+  <h2 class="section-title reveal">Los Forajidos</h2>
+  <div class="section-divider reveal"><span>💀</span></div>
+  <p class="fauna-intro reveal" style="max-width:650px;margin:0 auto 3rem;text-align:center;">
+    Entre la ley y el caos, vivieron hombres y mujeres cuyas leyendas superaron a la realidad. Sus nombres resonaban en cada saloon, en cada tablón de madera: <em>WANTED.</em>
+  </p>
+  <div class="wanted-grid">
+
+    <!-- Cartel 1 -->
+    <div class="wanted-card reveal">
+      <div class="wanted-inner">
+        <div class="wanted-front">
+          <div class="photo-card">
+            <img src="wanted_poster_1.png" alt="Wanted Poster - Black Jack McCord">
+            <p class="photo-card-title">— WANTED DEAD OR ALIVE —</p>
+          </div>
+        </div>
+        <div class="wanted-back">
+          <h3>Black Jack McCord</h3>
+          <p>El pistolero más temido de Texas. Asaltó 14 diligencias, robó 3 bancos y nunca fue capturado. Se decía que podía desenfundar en menos de un segundo.</p>
+          <p class="crime">★ RECOMPENSA: $5,000 DÓLARES ★</p>
+        </div>
+      </div>
+      <p class="wanted-caption">— Pasa el ratón para ver su historia —</p>
+    </div>
+
+    <!-- Cartel 2 -->
+    <div class="wanted-card reveal">
+      <div class="wanted-inner">
+        <div class="wanted-front">
+          <div class="photo-card">
+            <img src="wanted_poster_2.png" alt="Wanted Poster - Deadwood Kate">
+            <p class="photo-card-title">— WANTED DEAD OR ALIVE —</p>
+          </div>
+        </div>
+        <div class="wanted-back">
+          <h3>Deadwood Kate</h3>
+          <p>La única mujer en la lista de los más buscados del Territorio. Lideró su propia banda durante 5 años. Ningún sheriff pudo con ella. Desapareció en México en 1887.</p>
+          <p class="crime">★ RECOMPENSA: $3,000 DÓLARES ★</p>
+        </div>
+      </div>
+      <p class="wanted-caption">— Pasa el ratón para ver su historia —</p>
+    </div>
+
+    <!-- Cartel 3 — imagen forajidos.png -->
+    <div class="wanted-card reveal">
+      <div class="wanted-inner">
+        <div class="wanted-front">
+          <div class="photo-card">
+            <img src="forajidos.png" alt="La Banda del Diablo">
+            <p class="photo-card-title">— LA BANDA DEL DIABLO —</p>
+          </div>
+        </div>
+        <div class="wanted-back">
+          <h3>La Banda del Diablo</h3>
+          <p>Una pandilla de seis pistoleros que sembró el terror desde Kansas hasta Nuevo México durante la década de 1880. Su cabecilla jamás fue identificado.</p>
+          <p class="crime">★ RECOMPENSA: $10,000 DÓLARES ★</p>
+        </div>
+      </div>
+      <p class="wanted-caption">— Pasa el ratón para ver su historia —</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     INDIOS / PUEBLOS NATIVOS
+════════════════════════════════════════════ -->
+<section id="indios">
+  <h2 class="section-title reveal">Los Pueblos de la Tierra</h2>
+  <div class="section-divider reveal"><span>🪶</span></div>
+  <div class="indios-layout">
+    <div class="indios-img reveal-left">
+      <img src="indios.png" alt="Pueblos Nativos Americanos">
+      <span class="feather-deco">🪶</span>
+    </div>
+    <div class="reveal-right">
+      <p style="font-size:1.1rem;line-height:1.9;color:var(--crema);margin-bottom:1.5rem;">
+        Mucho antes de que el hombre blanco pisara estas tierras, docenas de naciones vivían en perfecta armonía con la naturaleza. Cazaban el bisonte, siguiendo sus movimientos como las estrellas guían a los navegantes.
+      </p>
+      <p style="font-size:1.05rem;line-height:1.9;color:var(--sepia);margin-bottom:2rem;">
+        Sus tradiciones, su espiritualidad y su conocimiento de la tierra eran insuperables. Defendieron su hogar con una valentía que la historia nunca olvidará.
+      </p>
+      <div class="tribe-cards">
+        <div class="tribe-card">
+          <h4>🦅 Los Sioux</h4>
+          <p>Guerreros de las Grandes Llanuras. En Little Bighorn detuvieron al general Custer.</p>
+        </div>
+        <div class="tribe-card">
+          <h4>🐍 Los Apache</h4>
+          <p>Maestros del desierto. Gerónimo resistió durante décadas en Arizona y Nuevo México.</p>
+        </div>
+        <div class="tribe-card">
+          <h4>🌙 Los Comanche</h4>
+          <p>Los mejores jinetes del Oeste. Dominaban Texas y Oklahoma con sus caballadas.</p>
+        </div>
+        <div class="tribe-card">
+          <h4>🏔️ Los Navajo</h4>
+          <p>Tejedores y guardianes del cañón. Su Camino de las Lágrimas nunca fue olvidado.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     CABALLOS
+════════════════════════════════════════════ -->
+<section id="caballos">
+  <div class="caballos-content">
+    <h2 class="reveal">Caballos Salvajes</h2>
+    <p class="reveal">El mustang americano era el símbolo definitivo de la libertad del Oeste. Descendientes de los caballos españoles traídos por los conquistadores, se adaptaron a la dureza de las llanuras con una resistencia sobrenatural.</p>
+    <p class="reveal">Para los nativos americanos, el caballo era sagrado — un regalo de los dioses que transformó para siempre su forma de cazar, de guerrear y de vivir.</p>
+    <ul class="fact-list">
+      <li class="reveal">Los mustangs podían recorrer 50 km al día sin descanso</li>
+      <li class="reveal">Un vaquero experto tardaba semanas en domar a uno</li>
+      <li class="reveal">En 1800 había más de 2 millones de mustangs libres</li>
+      <li class="reveal">El Pony Express usaba caballos cada 15 km de relevo</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FERROCARRIL
+════════════════════════════════════════════ -->
+<section id="ferrocarril">
+  <h2 class="section-title reveal">El Hierro que Cruzó América</h2>
+  <div class="section-divider reveal"><span>🚂</span></div>
+  <div class="ferro-layout">
+    <div class="ferro-img reveal-left">
+      <img src="ferrocarril_salvaje.png" alt="Locomotora de vapor en el Oeste Americano">
+    </div>
+    <div class="reveal-right">
+      <p style="font-size:1.05rem;line-height:1.9;color:var(--crema);margin-bottom:2rem;">
+        El ferrocarril transcontinental fue la hazaña más ambiciosa de la América del siglo XIX. Miles de trabajadores chinos e irlandeses clavaron raíles bajo el sol abrasador del desierto y el frío glacial de las montañas.
+      </p>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-year">1862</div>
+          <div class="timeline-text">El Congreso aprueba el Pacific Railroad Act, financiando la construcción del primer ferrocarril transcontinental.</div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-year">1869</div>
+          <div class="timeline-text">El "Golden Spike" se clava en Promontory Summit, Utah. Las vías del Este y el Oeste se unen por primera vez.</div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-year">1876</div>
+          <div class="timeline-text">El tren lleva colonos, ganado y mercancías. Las ciudades del Oeste crecen de la noche a la mañana junto a las vías.</div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-year">1890</div>
+          <div class="timeline-text">Cinco líneas transcontinentales cruzan el país. La frontera oficial del Oeste queda cerrada para siempre.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FAUNA
+════════════════════════════════════════════ -->
+<section id="fauna">
+  <h2 class="section-title reveal">Fauna del Oeste Salvaje</h2>
+  <div class="section-divider reveal"><span>🦅</span></div>
+  <p class="fauna-intro reveal">
+    Las llanuras, montañas y desiertos del Oeste albergaban una biodiversidad extraordinaria. Estos animales eran fuente de vida, espiritualidad y sustento para todos sus habitantes.
+  </p>
+  <div class="fauna-grid">
+    <div class="fauna-card">
+      <div class="fauna-img">
+        <img src="bisonte.jpg" alt="Bisonte Americano">
+      </div>
+      <div class="fauna-name">Bisonte Americano</div>
+      <div class="fauna-desc">El rey de las praderas. Llegó a haber 60 millones. Base de la vida de los pueblos nativos: alimento, cobija y herramienta.</div>
+    </div>
+    <div class="fauna-card">
+      <div class="fauna-img">
+        <img src="https://image.pollinations.ai/prompt/Majestic%20Bald%20Eagle%20portrait%20in%20the%20Old%20West%20mountains%20cinematic%20lighting%20ultra%20realistic%208k%20highly%20detailed?width=800&height=600&nologo=true" alt="Águila Calva">
+      </div>
+      <div class="fauna-name">Águila Calva</div>
+      <div class="fauna-desc">Símbolo sagrado de América. Sus plumas eran el mayor honor que un guerrero nativo podía recibir en batalla.</div>
+    </div>
+    <div class="fauna-card">
+      <div class="fauna-img">
+        <img src="lobo.jpg" alt="Lobo Gris">
+      </div>
+      <div class="fauna-name">Lobo Gris</div>
+      <div class="fauna-desc">Cazador supremo de las llanuras. Los nativos lo consideraban hermano y guía espiritual en la oscuridad.</div>
+    </div>
+    <div class="fauna-card">
+      <div class="fauna-img">
+        <img src="venado.jpg" alt="Venado de Cola Blanca">
+      </div>
+      <div class="fauna-name">Venado de Cola Blanca</div>
+      <div class="fauna-desc">El animal más cazado del Oeste. Su cuero vestía a colonos y nativos por igual a lo largo de toda la frontera.</div>
+    </div>
+    <div class="fauna-card">
+      <div class="fauna-img">
+        <img src="serpiente.jpg" alt="Serpiente de Cascabel">
+      </div>
+      <div class="fauna-name">Serpiente de Cascabel</div>
+      <div class="fauna-desc">El peligro silencioso del desierto. Todo vaquero sabía que una botas resistente podía salvarle la vida.</div>
+    </div>
+    <div class="fauna-card">
+      <div class="fauna-img">
+        <img src="puma.jpg" alt="Puma Americano">
+      </div>
+      <div class="fauna-name">Puma Americano</div>
+      <div class="fauna-desc">El fantasma de las montañas. Silencioso y veloz, era el depredador que los ganaderos más temían al caer la noche.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     MAPA INTERACTIVO
+════════════════════════════════════════════ -->
+<section id="mapa">
+  <h2 class="section-title reveal">El Mapa del Oeste</h2>
+  <div class="section-divider reveal"><span>🗺️</span></div>
+  <p class="fauna-intro reveal">Explora los territorios del Salvaje Oeste. <em>Haz clic en cada región</em> para descubrir su historia.</p>
+
+  <div class="mapa-container reveal">
+    <div class="mapa-svg-wrap">
+      <svg viewBox="0 0 900 580" xmlns="http://www.w3.org/2000/svg">
+        <!-- Fondo con textura -->
+        <defs>
+          <filter id="roughen">
+            <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="5" result="noise"/>
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="3" xChannelSelector="R" yChannelSelector="G"/>
+          </filter>
+        </defs>
+        <rect width="900" height="580" fill="rgba(30,15,5,0.5)" rx="4"/>
+
+        <!-- CALIFORNIA -->
+        <polygon id="r-california" class="region" onclick="selectRegion('california')"
+          points="60,80 130,60 155,120 170,200 160,300 140,380 80,400 50,350 45,260 50,180"/>
+        <text class="region-label region-label-big" x="95" y="220" text-anchor="middle">CALIFORNIA</text>
+
+        <!-- NEVADA -->
+        <polygon id="r-nevada" class="region" onclick="selectRegion('nevada')"
+          points="170,200 155,120 230,95 260,110 280,180 270,280 210,310 160,300"/>
+        <text class="region-label region-label-big" x="215" y="210" text-anchor="middle">NEVADA</text>
+
+        <!-- ARIZONA -->
+        <polygon id="r-arizona" class="region" onclick="selectRegion('arizona')"
+          points="160,300 210,310 270,280 280,380 260,430 200,450 140,440 120,400 140,380"/>
+        <text class="region-label region-label-big" x="200" y="380" text-anchor="middle">ARIZONA</text>
+
+        <!-- NEW MEXICO -->
+        <polygon id="r-newmexico" class="region" onclick="selectRegion('newmexico')"
+          points="280,280 330,270 370,280 390,360 380,450 320,460 260,430 280,380"/>
+        <text class="region-label region-label-big" x="325" y="370" text-anchor="middle">N. MÉXICO</text>
+
+        <!-- COLORADO -->
+        <polygon id="r-colorado" class="region" onclick="selectRegion('colorado')"
+          points="330,175 430,170 440,270 390,280 370,280 330,270 290,250 280,180"/>
+        <text class="region-label region-label-big" x="365" y="230" text-anchor="middle">COLORADO</text>
+
+        <!-- WYOMING -->
+        <polygon id="r-wyoming" class="region" onclick="selectRegion('wyoming')"
+          points="280,90 380,80 430,85 430,170 330,175 280,180 260,110"/>
+        <text class="region-label region-label-big" x="355" y="135" text-anchor="middle">WYOMING</text>
+
+        <!-- MONTANA -->
+        <polygon id="r-montana" class="region" onclick="selectRegion('montana')"
+          points="230,30 430,20 480,25 480,80 430,85 380,80 280,90 230,80"/>
+        <text class="region-label region-label-big" x="355" y="58" text-anchor="middle">MONTANA</text>
+
+        <!-- KANSAS -->
+        <polygon id="r-kansas" class="region" onclick="selectRegion('kansas')"
+          points="430,270 540,260 560,340 530,360 440,360 390,360 390,280"/>
+        <text class="region-label region-label-big" x="480" y="320" text-anchor="middle">KANSAS</text>
+
+        <!-- TEXAS -->
+        <polygon id="r-texas" class="region" onclick="selectRegion('texas')"
+          points="380,360 440,360 530,360 560,380 570,460 560,530 500,550 420,555 380,520 360,460 380,450 390,360"/>
+        <text class="region-label region-label-big" x="470" y="460" text-anchor="middle">TEXAS</text>
+
+        <!-- INDIAN TERRITORY -->
+        <polygon id="r-indianterr" class="region" onclick="selectRegion('indianterr')"
+          points="530,320 600,310 620,370 610,410 560,420 530,400 530,360 560,340"/>
+        <text class="region-label" x="572" y="368" text-anchor="middle">TERRITORIO</text>
+        <text class="region-label" x="572" y="382" text-anchor="middle">INDIO</text>
+
+        <!-- GRANDES LLANURAS (Dakota) -->
+        <polygon id="r-montana" class="region" onclick="selectRegion('montana')"
+          points="480,25 620,20 650,30 650,120 560,130 480,120 480,80"/>
+        <text class="region-label" x="565" y="75" text-anchor="middle">DAKOTA</text>
+
+        <!-- NEBRASKA -->
+        <polygon id="r-kansas" class="region" onclick="selectRegion('kansas')"
+          points="480,120 560,130 650,120 660,190 560,200 440,200 430,170 480,120"/>
+        <text class="region-label" x="555" y="165" text-anchor="middle">NEBRASKA</text>
+
+        <!-- OKLAHOMA / SURROUNDING -->
+        <polygon id="r-indianterr" class="region" onclick="selectRegion('indianterr')"
+          points="440,360 530,360 530,400 560,420 550,450 480,460 440,450 440,360"/>
+        <text class="region-label" x="490" y="410" text-anchor="middle">OKLAHOMA</text>
+
+        <!-- Ríos decorativos -->
+        <path d="M 150 350 Q 250 320 350 380 Q 450 440 550 520" stroke="rgba(100,150,200,0.5)" stroke-width="2" fill="none"/>
+        <path d="M 230 95 Q 280 140 330 175 Q 380 200 430 170" stroke="rgba(100,150,200,0.4)" stroke-width="1.5" fill="none"/>
+
+        <!-- Etiquetas de ciudades -->
+        <circle cx="470" cy="465" r="4" fill="var(--rojo-vivo)" opacity="0.8"/>
+        <text class="region-label" x="480" y="470" fill="var(--oro)" font-size="9">San Antonio</text>
+        <circle cx="150" cy="175" r="4" fill="var(--rojo-vivo)" opacity="0.8"/>
+        <text class="region-label" x="162" y="178" fill="var(--oro)" font-size="9">San Francisco</text>
+        <circle cx="503" cy="326" r="4" fill="var(--rojo-vivo)" opacity="0.8"/>
+        <text class="region-label" x="515" y="330" fill="var(--oro)" font-size="9">Dodge City</text>
+        <circle cx="233" cy="395" r="4" fill="var(--rojo-vivo)" opacity="0.8"/>
+        <text class="region-label" x="245" y="399" fill="var(--oro)" font-size="9">Tombstone</text>
+
+        <!-- Brújula decorativa -->
+        <g transform="translate(810,80)">
+          <circle cx="0" cy="0" r="40" fill="none" stroke="rgba(201,168,76,0.3)" stroke-width="1"/>
+          <circle cx="0" cy="0" r="35" fill="none" stroke="rgba(201,168,76,0.15)" stroke-width="0.5"/>
+          <text text-anchor="middle" y="-22" fill="var(--oro)" font-size="11" font-family="Cinzel Decorative, serif">N</text>
+          <text text-anchor="middle" y="28" fill="var(--sepia)" font-size="9">S</text>
+          <text text-anchor="middle" x="25" y="4" fill="var(--sepia)" font-size="9">E</text>
+          <text text-anchor="middle" x="-25" y="4" fill="var(--sepia)" font-size="9">O</text>
+          <polygon points="0,-18 4,0 0,5 -4,0" fill="var(--oro)" opacity="0.9"/>
+          <polygon points="0,18 4,0 0,5 -4,0" fill="var(--sepia)" opacity="0.5"/>
+        </g>
+
+        <!-- Título del mapa -->
+        <text x="450" y="555" text-anchor="middle" fill="rgba(201,168,76,0.4)" font-size="11" font-family="Special Elite, cursive">EL GRAN OESTE AMERICANO · CIRCA 1880</text>
+      </svg>
+    </div>
+
+    <div class="mapa-info" id="mapa-info">
+      <h3>Haz clic en un territorio</h3>
+      <p>Cada región del Oeste tiene su propia historia épica de conquista, resistencia y leyenda. Explóralas todas.</p>
+    </div>
+
+    <div class="mapa-legend">
+      <div class="legend-item"><div class="legend-dot" style="background:rgba(201,168,76,0.4)"></div>Territorio</div>
+      <div class="legend-item"><div class="legend-dot" style="background:var(--rojo-vivo)"></div>Ciudad histórica</div>
+      <div class="legend-item"><div class="legend-dot" style="background:rgba(100,150,200,0.6)"></div>Río</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════ -->
+<footer>
+  <div class="footer-logo">☆ EL SALVAJE OESTE ☆</div>
+  <div class="footer-stars">· · · · ·</div>
+  <p class="footer-text">
+    <em>"El Oeste no fue conquistado. Fue vivido."</em><br><br>
+    Una tierra de honor, pólvora, cielos eternos y almas libres.<br>
+    La América Antigua vive para siempre en nuestra memoria.
+  </p>
+  <div class="footer-stars">★ ★ ★</div>
+  <p style="color:var(--marron-claro);font-size:0.75rem;margin-top:1rem;letter-spacing:0.2em;">1865 – 1895 · LA FRONTERA AMERICANA</p>
+</footer>
+
+<!-- ═══════════════════════════════════════════
+     SCRIPTS
+════════════════════════════════════════════ -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
